@@ -1,0 +1,27 @@
+{
+    "simulation": {
+        "years": 15,
+        "discountRate": 0.08
+    },
+    "assets": {
+        "solarPanels": {
+            "count": 50,
+            "capExPerUnit": 15000.00,
+            "annualOpExPerUnit": 500.00,
+            "dailyBaseYield_kWh": 10.0
+        },
+        "windTurbines": {
+            "count": 20,
+            "capExPerUnit": 50000.00,
+            "annualOpExPerUnit": 1500.00,
+            "dailyBaseYield_kWh": 25.0
+        },
+        "agrivoltaicTracts": {
+            "count": 30,
+            "capExPerUnit": 20000.00,
+            "annualOpExPerUnit": 800.00,
+            "dailyBaseYield_kWh": 8.0,
+            "annualCropRevenuePerUnit": 1200.00
+        }
+    }
+}

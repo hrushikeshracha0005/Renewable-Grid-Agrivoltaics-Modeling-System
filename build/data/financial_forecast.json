@@ -1,0 +1,167 @@
+{
+    "gridComposition": {
+        "agrivoltaicTracts": 30,
+        "solarPanels": 50,
+        "windTurbines": 20
+    },
+    "summary": {
+        "discountRate": 0.08,
+        "simulationYears": 15,
+        "systemLCOE_perKWh": 1.3066502089281509,
+        "totalCapEx": 2350000.0,
+        "totalDiscountedCosts": 2795389.1551942476,
+        "totalDiscountedEnergy_kWh": 2139355.380723747
+    },
+    "yearlyBreakdown": [
+        {
+            "cropRevenue": 26807.671232874618,
+            "discountFactor": 0.9259259259259258,
+            "discountedEnergyYield_kWh": 234957.40740739758,
+            "discountedNetOpEx": 48326.2303399309,
+            "netOpEx": 52192.32876712538,
+            "rawEnergyYield_kWh": 253753.9999999894,
+            "rawOpEx": 79000.0,
+            "year": 1
+        },
+        {
+            "cropRevenue": 27419.17808218959,
+            "discountFactor": 0.8573388203017832,
+            "discountedEnergyYield_kWh": 225992.27537722499,
+            "discountedNetOpEx": 44222.24101321193,
+            "netOpEx": 51580.821917810405,
+            "rawEnergyYield_kWh": 263597.38999999524,
+            "rawOpEx": 79000.0,
+            "year": 2
+        },
+        {
+            "cropRevenue": 26718.90410958631,
+            "discountFactor": 0.7938322410201696,
+            "discountedEnergyYield_kWh": 196998.71601603535,
+            "discountedNetOpEx": 41502.41951367748,
+            "netOpEx": 52281.09589041369,
+            "rawEnergyYield_kWh": 248161.64654999194,
+            "rawOpEx": 79000.0,
+            "year": 3
+        },
+        {
+            "cropRevenue": 26847.123287669125,
+            "discountFactor": 0.7350298527964533,
+            "discountedEnergyYield_kWh": 184517.85966369289,
+            "discountedNetOpEx": 38333.92129277614,
+            "netOpEx": 52152.87671233088,
+            "rawEnergyYield_kWh": 251034.51099528355,
+            "rawOpEx": 79000.0,
+            "year": 4
+        },
+        {
+            "cropRevenue": 26482.191780820747,
+            "discountFactor": 0.6805831970337529,
+            "discountedEnergyYield_kWh": 169517.99623967762,
+            "discountedNetOpEx": 35742.73781901452,
+            "netOpEx": 52517.80821917925,
+            "rawEnergyYield_kWh": 249077.55139783522,
+            "rawOpEx": 79000.0,
+            "year": 5
+        },
+        {
+            "cropRevenue": 26511.780821916498,
+            "discountFactor": 0.6301696268831045,
+            "discountedEnergyYield_kWh": 155915.72350261718,
+            "discountedNetOpEx": 33076.48149521149,
+            "netOpEx": 52488.2191780835,
+            "rawEnergyYield_kWh": 247418.65816953967,
+            "rawOpEx": 79000.0,
+            "year": 6
+        },
+        {
+            "cropRevenue": 27892.602739724334,
+            "discountFactor": 0.5834903952621338,
+            "discountedEnergyYield_kWh": 149077.86295991557,
+            "discountedNetOpEx": 29820.675428217142,
+            "netOpEx": 51107.39726027567,
+            "rawEnergyYield_kWh": 255493.25947849095,
+            "rawOpEx": 79000.0,
+            "year": 7
+        },
+        {
+            "cropRevenue": 27172.602739724407,
+            "discountFactor": 0.5402688845019757,
+            "discountedEnergyYield_kWh": 135323.00340807356,
+            "discountedNetOpEx": 28000.73010444985,
+            "netOpEx": 51827.3972602756,
+            "rawEnergyYield_kWh": 250473.4351540815,
+            "rawOpEx": 79000.0,
+            "year": 8
+        },
+        {
+            "cropRevenue": 26304.65753424471,
+            "discountFactor": 0.5002489671314589,
+            "discountedEnergyYield_kWh": 122458.04292508343,
+            "discountedNetOpEx": 26360.79064113259,
+            "netOpEx": 52695.34246575529,
+            "rawEnergyYield_kWh": 244794.19443339508,
+            "rawOpEx": 79000.0,
+            "year": 9
+        },
+        {
+            "cropRevenue": 27300.821917806596,
+            "discountFactor": 0.46319348808468414,
+            "discountedEnergyYield_kWh": 115933.64257325513,
+            "discountedNetOpEx": 23946.722627002415,
+            "netOpEx": 51699.17808219341,
+            "rawEnergyYield_kWh": 250292.03897628924,
+            "rawOpEx": 79000.0,
+            "year": 10
+        },
+        {
+            "cropRevenue": 27143.013698628514,
+            "discountFactor": 0.4288828593376705,
+            "discountedEnergyYield_kWh": 105495.74975889495,
+            "discountedNetOpEx": 22240.572561566612,
+            "netOpEx": 51856.986301371486,
+            "rawEnergyYield_kWh": 245978.00416135407,
+            "rawOpEx": 79000.0,
+            "year": 11
+        },
+        {
+            "cropRevenue": 27290.958904107778,
+            "discountFactor": 0.3971137586459912,
+            "discountedEnergyYield_kWh": 97313.10286357044,
+            "discountedNetOpEx": 20534.371665569783,
+            "netOpEx": 51709.04109589222,
+            "rawEnergyYield_kWh": 245050.94760597462,
+            "rawOpEx": 79000.0,
+            "year": 12
+        },
+        {
+            "cropRevenue": 26906.30136986072,
+            "discountFactor": 0.367697924672214,
+            "discountedEnergyYield_kWh": 88927.11247028373,
+            "discountedNetOpEx": 19154.74487480197,
+            "netOpEx": 52093.698630139275,
+            "rawEnergyYield_kWh": 241848.2849734825,
+            "rawOpEx": 79000.0,
+            "year": 13
+        },
+        {
+            "cropRevenue": 27044.38356164154,
+            "discountFactor": 0.34046104136316113,
+            "discountedEnergyYield_kWh": 81456.1245902128,
+            "discountedNetOpEx": 17688.86327726849,
+            "netOpEx": 51955.616438358455,
+            "rawEnergyYield_kWh": 239252.40980311055,
+            "rawOpEx": 79000.0,
+            "year": 14
+        },
+        {
+            "cropRevenue": 26856.98630136804,
+            "discountFactor": 0.31524170496588994,
+            "discountedEnergyYield_kWh": 75470.76096781214,
+            "discountedNetOpEx": 16437.652540416493,
+            "netOpEx": 52143.013698631956,
+            "rawEnergyYield_kWh": 239406.0169671341,
+            "rawOpEx": 79000.0,
+            "year": 15
+        }
+    ]
+}
